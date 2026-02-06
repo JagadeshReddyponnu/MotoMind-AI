@@ -1,1 +1,25 @@
-*.pt filter=lfs diff=lfs merge=lfs -text
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Large model files
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
